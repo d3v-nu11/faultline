@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Faultline Investigation Report</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #0d1117;
+            color: #e6edf3;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 32px;
+            line-height: 1.6;
+        }
+
+        main {
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        header {
+            border-bottom: 1px solid #30363d;
+            padding-bottom: 20px;
+            margin-bottom: 24px;
+        }
+
+        h1 {
+            color: #62dfa0;
+            letter-spacing: 6px;
+            margin: 0;
+            font-size: 38px;
+        }
+
+        h2 {
+            font-size: 18px;
+            margin-top: 0;
+        }
+
+        .muted {
+            color: #8b949e;
+        }
+
+        .card {
+            background: #161b22;
+            border: 1px solid #30363d;
+            border-radius: 10px;
+            padding: 24px;
+            margin-bottom: 20px;
+            overflow-x: auto;
+        }
+
+        .success {
+            color: #62dfa0;
+        }
+
+        .warning {
+            color: #e3b341;
+        }
+
+        .neutral {
+            color: #8b949e;
+        }
+
+        .classification {
+            font-size: 26px;
+            font-weight: bold;
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            font-size: 14px;
+        }
+
+        th, td {
+            text-align: left;
+            padding: 12px;
+            border-bottom: 1px solid #30363d;
+        }
+
+        th {
+            color: #8b949e;
+        }
+
+        pre {
+            white-space: pre-wrap;
+            overflow-wrap: anywhere;
+            font-size: 13px;
+            color: #b1bac4;
+        }
+
+        summary {
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        footer {
+            color: #8b949e;
+            text-align: center;
+            font-size: 12px;
+            padding: 20px;
+        }
+
+        @media print {
+            body, .card {
+                background: white;
+                color: black;
+            }
+
+            pre, .muted, th {
+                color: #333;
+            }
+        }
+    </style>
+</head>
+<body>
+<main>
+
+    <header>
+        <h1>FAULTLINE</h1>
+        <div class="muted">
+            NETWORK INVESTIGATION REPORT
+        </div>
+    </header>
+
+    <section class="card">
+        <h2>Investigation information</h2>
+        <div>ID: FL-20260101-00000000000000000000000000000000</div>
+        <div>Created: 2026-01-01T00:00:00+00:00</div>
+        <div>Version: 0.8.0</div>
+        <div>Mode: full</div>
+        <div>Privacy mode: Enabled</div>
+    </section>
+
+    <section class="card">
+        <h2>Diagnostic assessment</h2>
+
+        <div class="classification success">
+            No faults detected
+        </div>
+
+        <p class="muted">
+            Confidence: Strong supporting evidence
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>Network performance</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Destination</th>
+                    <th>Target IP</th>
+                    <th>Replies</th>
+                    <th>Loss (%)</th>
+                    <th>Avg</th>
+                    <th>Min</th>
+                    <th>Max</th>
+                    <th>Jitter</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>Cloudflare</td><td>1.1.1.1</td><td>5/5</td><td>0.0</td><td>11.0</td><td>10.0</td><td>12.0</td><td>0.75</td></tr><tr><td>Google</td><td>8.8.8.8</td><td>5/5</td><td>0.0</td><td>11.0</td><td>10.0</td><td>12.0</td><td>0.75</td></tr><tr><td>Quad9</td><td>9.9.9.9</td><td>5/5</td><td>0.0</td><td>11.0</td><td>10.0</td><td>12.0</td><td>0.75</td></tr>
+            </tbody>
+        </table>
+
+        <p class="muted">
+            Latency and jitter measured in milliseconds.
+        </p>
+    </section>
+
+    <section class="card">
+        <h2>Supporting evidence</h2>
+        <ul><li>Detailed evidence removed by privacy mode.</li></ul>
+    </section>
+
+    <section class="card">
+        <details>
+            <summary>Complete investigation details</summary>
+            <pre>=================================================================
+FAULTLINE - NETWORK INVESTIGATION REPORT
+=================================================================
+
+Investigation ID: FL-20260101-00000000000000000000000000000000
+Created: 2026-01-01T00:00:00+00:00
+Faultline version: 0.8.0
+Diagnostic mode: FULL
+Privacy mode: Enabled
+
+-----------------------------------------------------------------
+SYSTEM INFORMATION
+-----------------------------------------------------------------
+Os: Windows
+Environment: Windows
+
+-----------------------------------------------------------------
+NETWORK CONFIGURATION
+-----------------------------------------------------------------
+Adapter available: True
+Adapter connected: True
+Valid ipv4: True
+Link local only: False
+Dhcp enabled: True
+Gateway configured: True
+Dns configured: True
+
+-----------------------------------------------------------------
+CONNECTIVITY
+-----------------------------------------------------------------
+Gateway reachable: True
+External tcp: True
+Dns resolution: True
+Route reached: True
+
+-----------------------------------------------------------------
+NETWORK PERFORMANCE
+-----------------------------------------------------------------
+Cloudflare:
+    Sent: 5
+    Received: 5
+    Packet loss: 0.0
+    Average: 11.0
+    Minimum: 10.0
+    Maximum: 12.0
+    Jitter: 0.75
+    Target: 1.1.1.1
+Google:
+    Sent: 5
+    Received: 5
+    Packet loss: 0.0
+    Average: 11.0
+    Minimum: 10.0
+    Maximum: 12.0
+    Jitter: 0.75
+    Target: 8.8.8.8
+Quad9:
+    Sent: 5
+    Received: 5
+    Packet loss: 0.0
+    Average: 11.0
+    Minimum: 10.0
+    Maximum: 12.0
+    Jitter: 0.75
+    Target: 9.9.9.9
+
+-----------------------------------------------------------------
+ROUTING
+-----------------------------------------------------------------
+Hop count: 8
+Reached: True
+Method: ICMP
+
+-----------------------------------------------------------------
+DIAGNOSTIC ASSESSMENT
+-----------------------------------------------------------------
+Classification: No faults detected
+Confidence: Strong supporting evidence
+Evidence:
+    - Detailed evidence removed by privacy mode.
+
+=================================================================
+END OF INVESTIGATION REPORT
+=================================================================
+</pre>
+        </details>
+    </section>
+
+    <footer>
+        FAULTLINE | Evidence-based network diagnostics
+    </footer>
+
+</main>
+</body>
+</html>

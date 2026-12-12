@@ -1,0 +1,26 @@
+# Virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# IDE configuration
+.vscode/
+
+# Local configuration and secrets
+.env
+.env.*
+
+# Manual version backups
+main_v*.py
+
+# Test and coverage files
+.pytest_cache/
+.coverage
+
+# Generated reports
+reports/
+build/
+dist/
+*.egg-info/

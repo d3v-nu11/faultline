@@ -1,0 +1,84 @@
+=================================================================
+FAULTLINE - NETWORK INVESTIGATION REPORT
+=================================================================
+
+Investigation ID: FL-20260101-00000000000000000000000000000000
+Created: 2026-01-01T00:00:00+00:00
+Faultline version: 0.8.0
+Diagnostic mode: FULL
+Privacy mode: Enabled
+
+-----------------------------------------------------------------
+SYSTEM INFORMATION
+-----------------------------------------------------------------
+Os: Windows
+Environment: Windows
+
+-----------------------------------------------------------------
+NETWORK CONFIGURATION
+-----------------------------------------------------------------
+Adapter available: True
+Adapter connected: True
+Valid ipv4: True
+Link local only: False
+Dhcp enabled: True
+Gateway configured: True
+Dns configured: True
+
+-----------------------------------------------------------------
+CONNECTIVITY
+-----------------------------------------------------------------
+Gateway reachable: True
+External tcp: True
+Dns resolution: True
+Route reached: True
+
+-----------------------------------------------------------------
+NETWORK PERFORMANCE
+-----------------------------------------------------------------
+Cloudflare:
+    Sent: 5
+    Received: 5
+    Packet loss: 0.0
+    Average: 11.0
+    Minimum: 10.0
+    Maximum: 12.0
+    Jitter: 0.75
+    Target: 1.1.1.1
+Google:
+    Sent: 5
+    Received: 5
+    Packet loss: 0.0
+    Average: 11.0
+    Minimum: 10.0
+    Maximum: 12.0
+    Jitter: 0.75
+    Target: 8.8.8.8
+Quad9:
+    Sent: 5
+    Received: 5
+    Packet loss: 0.0
+    Average: 11.0
+    Minimum: 10.0
+    Maximum: 12.0
+    Jitter: 0.75
+    Target: 9.9.9.9
+
+-----------------------------------------------------------------
+ROUTING
+-----------------------------------------------------------------
+Hop count: 8
+Reached: True
+Method: ICMP
+
+-----------------------------------------------------------------
+DIAGNOSTIC ASSESSMENT
+-----------------------------------------------------------------
+Classification: No faults detected
+Confidence: Strong supporting evidence
+Evidence:
+    - Detailed evidence removed by privacy mode.
+
+=================================================================
+END OF INVESTIGATION REPORT
+=================================================================

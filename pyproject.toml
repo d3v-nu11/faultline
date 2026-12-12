@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "faultline-diagnostics"
+dynamic = ["version"]
+description = "Evidence-based network diagnostics for Windows and Linux"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+license = "MIT"
+license-files = ["LICENSE"]
+
+[project.scripts]
+faultline = "faultline.main:main"
+
+[tool.setuptools]
+packages = ["faultline"]
+include-package-data = false
+
+[tool.setuptools.dynamic]
+version = {attr = "faultline.cli.VERSION"}

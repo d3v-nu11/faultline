@@ -10,24 +10,28 @@
 6. Build the portable application and run `--version`, `--help` and `--history`.
 7. Install the package with `python -m pip install .` inside a virtual environment and run `faultline --version`, `python -m faultline --help` and `faultline --history` from outside the checkout.
 
-The source baseline v0.8.0 passed 187 automated tests on Windows 11 and Ubuntu WSL, and live runs demonstrated the core workflow, exports and comparison. The v0.9 development updates add portable distribution, report-directory and package-layout tests. The wheel has been built and installed in an isolated Linux virtual environment and on Windows; the installed command has passed live Windows quick diagnostics. Native Ubuntu hardware validation and hosted CI results remain outstanding.
+The source baseline v0.8.0 passed 187 automated tests on Windows 11 and Ubuntu WSL, and live runs demonstrated the core workflow, exports and comparison. The v0.9 development updates add portable distribution, report-directory and package-layout tests. The wheel has been built and installed in an isolated Linux virtual environment and on Windows; the installed command has passed live Windows quick diagnostics. At that stage, native Ubuntu hardware validation and hosted CI results were still outstanding.
 
 ### v0.9.0 validation to date
 
 - Windows 11: 235 tests discovered, 233 passed and two skipped; full live diagnostics completed.
 - Reconstructed development source on Linux (Python 3.13): 235 tests passed.
 - Earlier v0.9 updates demonstrated Windows portable archive execution, wheel installation, private report exports and history.
-- Final v0.9.0 regression: Windows 233 passed, two skipped; Ubuntu WSL 235 passed. The Windows 0.9.0 wheel installed and reported the expected version. Hosted CI and native Linux hardware validation remain outstanding.
+- Final v0.9.0 regression: Windows 233 passed, two skipped; Ubuntu WSL 235 passed. The Windows 0.9.0 wheel installed and reported the expected version. Hosted CI and native Linux hardware validation were still outstanding at that stage.
 
-### v1.0.0 release candidate
+### v1.0.0 public release — 12 December 2026
 
 - Known personal test identifiers were replaced with synthetic fixture values. Windows regression after this change: 233 passed, two skipped.
 - The MIT licence was added to the source and distribution builders.
-- Final 1.0.0 verification is required before publication. A local regression pass is not a substitute for the hosted CI matrix or native Linux hardware testing.
+- Final local v1.0.0 Windows regression: 235 discovered, 233 passed, two skipped, zero failures. The CLI reported version 1.0.0.
+- The clean public repository's initial release commit (`a4e9611`) completed all six hosted GitHub Actions jobs successfully (Windows and Ubuntu, each with Python 3.12, 3.13 and 3.14). The workflow includes source tests, portable-build checks and installed-command smoke tests. See [CI results](https://github.com/d3v-nu11/faultline/actions).
+- The published portable archive ran successfully on Windows and reported v1.0.0. The downloaded wheel and portable archive both matched their original SHA-256 checksums. Checksums establish integrity against the published list, not independent publisher authenticity. The release assets are not signed or accompanied by build attestations.
+- Native Linux live hardware validation remains outstanding. Hosted Linux CI is not a substitute for live-network testing on native hardware.
+- The project has not undergone an independent security audit.
 
 ## Privacy and network behaviour
 
-Faultline performs active, low-volume diagnostic probes. The fixed public measurement targets are Cloudflare (1.1.1.1), Google (8.8.8.8) and Quad9 (9.9.9.9); the TCP test connects to 1.1.1.1:443, DNS resolves example.com through the system resolver, and route tracing targets 1.1.1.1. Network providers and destinations can observe these probes. Faultline does not intentionally send investigation reports to a remote service.
+Faultline performs active, low-volume diagnostic probes. The fixed public measurement targets are Cloudflare (1.1.1.1), Google (8.8.8.8) and Quad9 (9.9.9.9); the TCP test connects to 1.1.1.1:443, DNS resolves example.com through the system resolver, and route tracing targets 1.1.1.1. Source-address discovery also uses a UDP socket directed to 1.1.1.1:80; this does not send an application payload. The selected local gateway may receive ICMP probes. Network providers and destinations can observe these probes. Faultline does not intentionally send investigation reports to a remote service.
 
 Private export removes many device and network identifiers using an allowlist, but retains metadata such as investigation ID, time, tool version, OS/environment, selected diagnostic flags and measurements. Terminal output is not redacted. Review every report before sharing. Ordinary exports may contain hostnames, IP addresses, route addresses and configuration details. Keep `reports/`, `~/.faultline/reports/` and any custom report directory out of public repositories. Files are stored locally without application-level encryption.
 

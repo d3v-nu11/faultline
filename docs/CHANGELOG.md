@@ -1,12 +1,14 @@
 # Changelog
 
-## v1.0.0 — public release candidate
+## v1.0.0 — public release (12 December 2026)
 
 - Adopt the MIT licence and include it in wheel and portable distributions.
 - Replace known personal test identifiers with synthetic fixture values.
 - Add contribution and security-reporting guidance and update public-facing documentation.
 - Synchronise the CLI and dynamically derived package version to 1.0.0.
-- No new diagnostic capabilities are claimed for this release; hosted CI and native Linux hardware validation remain pending.
+- No new diagnostic capabilities are claimed for this release. All six hosted Windows/Ubuntu CI jobs succeeded across Python 3.12–3.14. Native Linux hardware validation remains pending.
+- Published portable archive, installable wheel and SHA-256 checksum list. Both downloaded application assets matched their original checksums.
+- Post-release documentation refresh clarifies installation, privacy and validation status; application code and release assets are unchanged.
 
 ## v0.9.0
 
